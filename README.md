@@ -9,6 +9,7 @@ Building intelligent systems that bridge AI research and real-world applications
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/suyash-belekar)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_Projects-181717?style=for-the-badge&logo=github)](https://github.com/Suyash-Belekar)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge&logo=x)](https://x.com/@2belekarsuyash)
 
 </div>
 
